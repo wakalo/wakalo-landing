@@ -6,7 +6,6 @@ import HeroIn from "./HeroIn";
 const stats = [
   { value: "Web & mobile", label: "Applications sur mesure" },
   { value: "1 produit", label: "En bêta : Wakalo" },
-  { value: "4 experts", label: "Basés à Cotonou" },
 ];
 
 export default function CorpHero() {
@@ -85,7 +84,7 @@ export default function CorpHero() {
 
         {/* Stat strip */}
         <HeroIn delay={0.4}>
-          <dl className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-ink/10 bg-ink/10 sm:grid-cols-3">
+          <dl className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-ink/10 bg-ink/10 sm:grid-cols-2">
             {stats.map((s) => (
               <div key={s.label} className="bg-paper px-6 py-6">
                 <dt className="text-sm text-ink/60">{s.label}</dt>
