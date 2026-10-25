@@ -94,11 +94,11 @@ export default function ContactPage() {
   return (
     <main className="min-h-screen bg-paper text-ink">
       {/* Hero */}
-      <section className="pt-32 pb-16 lg:pt-40">
+      <section className="pt-28 pb-10 sm:pt-32 sm:pb-16 lg:pt-40">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <HeroIn>
             <SectionLabel index="—">Contact</SectionLabel>
-            <h1 className="mt-8 max-w-4xl font-display text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
+            <h1 className="mt-8 max-w-4xl font-display text-[2.5rem] font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
               Parlons de votre <span className="text-brand">projet</span>.
             </h1>
             <p className="mt-6 max-w-xl text-lg text-ink/70">
@@ -110,7 +110,7 @@ export default function ContactPage() {
       </section>
 
       {/* Form + info */}
-      <section className="pb-24 lg:pb-32">
+      <section className="pb-16 sm:pb-24 lg:pb-32">
         <div className="max-w-7xl mx-auto grid gap-10 px-6 sm:px-8 lg:grid-cols-12 lg:px-12">
           <Reveal className="lg:col-span-7">
             <form onSubmit={handleSubmit} className="space-y-6 rounded-[2rem] bg-white p-6 ring-1 ring-ink/10 sm:p-10">

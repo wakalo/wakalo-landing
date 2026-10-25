@@ -32,7 +32,7 @@ export default function WakaloShowcase() {
   return (
     <section
       id="products"
-      className="scroll-mt-16 relative overflow-hidden bg-gradient-to-b from-forest-deep via-[#04382b] to-[#021a14] text-white py-24 lg:py-32"
+      className="scroll-mt-16 relative overflow-hidden bg-gradient-to-b from-forest-deep via-[#04382b] to-[#021a14] text-white py-16 sm:py-24 lg:py-32"
     >
       <div aria-hidden className="pointer-events-none absolute -top-32 left-1/2 h-[30rem] w-[60rem] -translate-x-1/2 rounded-full bg-mint-bright/10 blur-3xl" />
 
@@ -52,7 +52,7 @@ export default function WakaloShowcase() {
                 Bêta
               </span>
             </div>
-            <h2 className="mt-6 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+            <h2 className="mt-6 font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
               Le covoiturage pensé pour le Bénin.
             </h2>
           </Reveal>
@@ -73,20 +73,23 @@ export default function WakaloShowcase() {
         </div>
 
         {/* Feature rows */}
-        <div className="mt-20 space-y-20 lg:mt-28 lg:space-y-28">
+        {/* Feature rows — on phones only the first mockup is shown, the rest become a compact list */}
+        <div className="mt-12 space-y-10 sm:mt-20 sm:space-y-20 lg:mt-28 lg:space-y-28">
           {features.map((f, i) => (
-            <div key={f.title} className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-              <Reveal className={i % 2 === 1 ? "lg:order-2" : ""}>
-                <div className="relative flex justify-center rounded-[2rem] bg-white/[0.04] px-6 py-12 ring-1 ring-white/10">
+            <div key={f.title} className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
+              <Reveal className={`${i % 2 === 1 ? "lg:order-2" : ""} ${i > 0 ? "hidden lg:block" : ""}`}>
+                <div className="relative flex justify-center rounded-[2rem] bg-white/[0.04] px-6 py-10 ring-1 ring-white/10 sm:py-12">
                   <PhoneMockup screen={f.screen} />
                 </div>
               </Reveal>
               <Reveal delay={0.1} className={i % 2 === 1 ? "lg:order-1" : ""}>
-                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint-bright/15 text-mint-bright">
-                  <f.icon className="h-6 w-6" />
-                </span>
-                <h3 className="mt-6 font-display text-3xl font-bold sm:text-4xl">{f.title}</h3>
-                <p className="mt-4 max-w-md text-lg leading-relaxed text-white/70">{f.desc}</p>
+                <div className="flex items-center gap-4 lg:block">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-mint-bright/15 text-mint-bright">
+                    <f.icon className="h-6 w-6" />
+                  </span>
+                  <h3 className="font-display text-2xl font-bold sm:text-3xl lg:mt-6 lg:text-4xl">{f.title}</h3>
+                </div>
+                <p className="mt-4 max-w-md text-base leading-relaxed text-white/70 sm:text-lg">{f.desc}</p>
               </Reveal>
             </div>
           ))}
@@ -94,7 +97,7 @@ export default function WakaloShowcase() {
 
         {/* CTA */}
         <Reveal>
-          <div className="mt-24 flex flex-col items-start justify-between gap-8 rounded-[2rem] bg-white/[0.06] p-8 ring-1 ring-white/10 sm:p-10 lg:flex-row lg:items-center">
+          <div className="mt-14 flex flex-col items-start justify-between gap-8 rounded-[2rem] bg-white/[0.06] p-6 ring-1 ring-white/10 sm:mt-24 sm:p-10 lg:flex-row lg:items-center">
             <div>
               <h3 className="font-display text-2xl font-bold sm:text-3xl">Rejoignez les premiers utilisateurs.</h3>
               <p className="mt-2 text-white/70">La bêta est gratuite et ouverte aux conducteurs comme aux passagers.</p>

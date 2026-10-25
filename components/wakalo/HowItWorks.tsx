@@ -29,19 +29,19 @@ const journeys = [
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="scroll-mt-16 bg-white text-ink py-24 lg:py-32">
+    <section id="how-it-works" className="scroll-mt-16 bg-white text-ink py-16 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <Reveal>
           <SectionLabel index="01">Comment ça marche</SectionLabel>
-          <h2 className="mt-6 max-w-2xl font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+          <h2 className="mt-6 max-w-2xl font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-5xl">
             Simple pour les passagers, utile pour les conducteurs.
           </h2>
         </Reveal>
 
-        <div className="mt-16 grid gap-6 lg:grid-cols-2">
+        <div className="mt-10 sm:mt-16 grid gap-6 lg:grid-cols-2">
           {journeys.map((j, ji) => (
             <Reveal key={j.title} delay={ji * 0.1}>
-              <div className={`h-full rounded-[2rem] p-8 sm:p-10 ${j.dark ? "bg-forest-deep text-white" : "bg-paper"}`}>
+              <div className={`h-full rounded-[2rem] p-6 sm:p-10 ${j.dark ? "bg-forest-deep text-white" : "bg-paper"}`}>
                 <div className="flex items-center gap-3">
                   <span
                     className={`flex h-12 w-12 items-center justify-center rounded-2xl ${

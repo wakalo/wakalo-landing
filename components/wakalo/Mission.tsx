@@ -18,12 +18,12 @@ const goals = [
 
 export default function Mission() {
   return (
-    <section className="bg-ink text-white py-24 lg:py-32">
+    <section className="bg-ink text-white py-16 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           <Reveal>
             <SectionLabel index="03" tone="dark">Pourquoi Wakalo</SectionLabel>
-            <h2 className="mt-6 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+            <h2 className="mt-6 font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-5xl">
               Des sièges vides d&apos;un côté, des voyageurs qui attendent de l&apos;autre.
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-white/70">
@@ -47,7 +47,7 @@ export default function Mission() {
           </Reveal>
         </div>
 
-        <ul className="mt-20 grid gap-6 md:grid-cols-3">
+        <ul className="mt-12 sm:mt-20 grid gap-6 md:grid-cols-3">
           {problems.map((p, i) => (
             <li key={p.title}>
               <Reveal delay={i * 0.08} className="h-full rounded-[1.5rem] bg-white/[0.05] p-8 ring-1 ring-white/10">
@@ -60,13 +60,13 @@ export default function Mission() {
         </ul>
 
         <Reveal>
-          <div className="mt-20 border-t border-white/10 pt-12">
+          <div className="mt-12 sm:mt-20 border-t border-white/10 pt-12">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">Nos objectifs 2025–2026</p>
             <dl className="mt-8 grid grid-cols-2 gap-8 lg:grid-cols-4">
               {goals.map((g) => (
                 <div key={g.label} className="flex flex-col-reverse">
                   <dt className="mt-2 text-white/60">{g.label}</dt>
-                  <dd className="font-display text-5xl font-bold text-mint-bright">{g.value}</dd>
+                  <dd className="font-display text-4xl font-bold text-mint-bright sm:text-5xl">{g.value}</dd>
                 </div>
               ))}
             </dl>

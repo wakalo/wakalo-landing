@@ -265,7 +265,7 @@ export default function TermsPage() {
         subtitle="En créant un compte, vous acceptez intégralement les présentes Conditions Générales d'Utilisation."
       />
 
-      <section className="pb-24">
+      <section className="pb-16 sm:pb-24">
         <div className="max-w-4xl mx-auto space-y-6 px-6 sm:px-8">
           {sections.map((section) => (
             <Reveal key={section.num}>
@@ -292,7 +292,7 @@ export default function TermsPage() {
           ))}
 
           <Reveal>
-            <article className="space-y-8 rounded-[1.5rem] bg-white p-8 ring-1 ring-ink/10 sm:p-10">
+            <article className="space-y-8 rounded-[1.5rem] bg-white p-6 ring-1 ring-ink/10 sm:p-10">
               {otherSections.map((section, index) => (
                 <div key={section.num} className={index > 0 ? "pt-8 border-t border-ink/10" : ""}>
                   <h2 className="mb-4 font-display text-xl font-bold sm:text-2xl">

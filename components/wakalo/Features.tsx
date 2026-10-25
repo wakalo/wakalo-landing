@@ -13,12 +13,12 @@ const features = [
 
 export default function Features() {
   return (
-    <section id="features" className="scroll-mt-16 bg-paper text-ink py-24 lg:py-32">
+    <section id="features" className="scroll-mt-16 bg-paper text-ink py-16 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-6">
             <SectionLabel index="02">Fonctionnalités</SectionLabel>
-            <h2 className="mt-6 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+            <h2 className="mt-6 font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-5xl">
               Tout ce qu&apos;il faut pour voyager mieux.
             </h2>
           </Reveal>
@@ -29,10 +29,10 @@ export default function Features() {
           </Reveal>
         </div>
 
-        <ul className="mt-16 grid gap-px overflow-hidden rounded-[2rem] border border-ink/10 bg-ink/10 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-10 sm:mt-16 grid gap-px overflow-hidden rounded-[2rem] border border-ink/10 bg-ink/10 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((f, i) => (
             <li key={f.title} className="bg-white">
-              <Reveal delay={(i % 3) * 0.06} className="h-full p-8">
+              <Reveal delay={(i % 3) * 0.06} className="h-full p-6 sm:p-8">
                 <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint-bright/20 text-brand">
                   <f.icon className="h-6 w-6" />
                 </span>

@@ -46,11 +46,11 @@ export default function AboutPage() {
   return (
     <main className="min-h-screen bg-paper text-ink">
       {/* Hero */}
-      <section className="pt-32 pb-20 lg:pt-40">
+      <section className="pt-28 pb-12 sm:pt-32 sm:pb-20 lg:pt-40">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <HeroIn>
             <SectionLabel index="—">À propos</SectionLabel>
-            <h1 className="mt-8 max-w-4xl font-display text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
+            <h1 className="mt-8 max-w-4xl font-display text-[2.5rem] font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
               Nous construisons le numérique <span className="text-brand">utile</span>, depuis Cotonou.
             </h1>
           </HeroIn>
@@ -58,7 +58,7 @@ export default function AboutPage() {
       </section>
 
       {/* Mission */}
-      <section className="bg-white py-24 lg:py-32">
+      <section className="bg-white py-16 sm:py-24 lg:py-32">
         <div className="max-w-7xl mx-auto grid gap-12 px-6 sm:px-8 lg:grid-cols-2 lg:items-center lg:px-12">
           <Reveal>
             <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem]">
@@ -92,7 +92,7 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section className="py-24 lg:py-32">
+      <section className="py-16 sm:py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <Reveal>
             <SectionLabel index="02">Nos valeurs</SectionLabel>
@@ -114,7 +114,7 @@ export default function AboutPage() {
       </section>
 
       {/* Products */}
-      <section className="bg-white py-24 lg:py-32">
+      <section className="bg-white py-16 sm:py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <Reveal>
             <SectionLabel index="03">Nos produits</SectionLabel>

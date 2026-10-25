@@ -11,13 +11,13 @@ type DocHeroProps = {
 // Shared hero for text-heavy pages (help, terms, legal)
 export default function DocHero({ eyebrow, title, subtitle, children }: DocHeroProps) {
   return (
-    <section className="bg-paper text-ink pt-32 pb-16 lg:pt-40 lg:pb-20">
+    <section className="bg-paper text-ink pt-28 pb-10 sm:pt-32 sm:pb-16 lg:pt-40 lg:pb-20">
       <div className="max-w-4xl mx-auto px-6 sm:px-8">
         <HeroIn>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand">{eyebrow}</p>
         </HeroIn>
         <HeroIn delay={0.1}>
-          <h1 className="mt-6 font-display text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl">{title}</h1>
+          <h1 className="mt-6 font-display text-[2.5rem] font-bold sm:text-6xl leading-[1.05] tracking-tight">{title}</h1>
         </HeroIn>
         {subtitle && (
           <HeroIn delay={0.2}>

@@ -17,10 +17,10 @@ export default function ProjectCTA() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/90 to-ink/40" />
 
-        <div className="relative max-w-7xl mx-auto px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
+        <div className="relative max-w-7xl mx-auto px-6 py-14 sm:px-8 sm:py-20 lg:px-12 lg:py-28">
           <Reveal>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-mint-bright">Basés à Cotonou · Ouverts au monde</p>
-            <h2 className="mt-6 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight sm:text-6xl">
+            <h2 className="mt-6 max-w-3xl font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-6xl">
               Parlons de votre projet.
             </h2>
             <p className="mt-6 max-w-xl text-lg text-paper/70">
