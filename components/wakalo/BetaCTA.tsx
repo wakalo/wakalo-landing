@@ -13,10 +13,10 @@ export default function BetaCTA() {
     <section id="beta" className="scroll-mt-16 bg-paper px-4 py-4 sm:px-6 sm:py-6">
       <div className="relative overflow-hidden rounded-[2rem] bg-forest-deep text-white">
         <div aria-hidden className="absolute -right-32 -top-32 h-[28rem] w-[28rem] rounded-full bg-mint-bright/20 blur-3xl" />
-        <div className="relative max-w-7xl mx-auto grid gap-12 px-6 py-20 sm:px-8 lg:grid-cols-12 lg:items-center lg:px-12 lg:py-28">
+        <div className="relative max-w-7xl mx-auto grid gap-12 px-6 py-14 sm:px-8 sm:py-20 lg:grid-cols-12 lg:items-center lg:px-12 lg:py-28">
           <Reveal className="lg:col-span-7">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-mint-bright">Programme bêta</p>
-            <h2 className="mt-6 font-display text-4xl font-bold leading-tight tracking-tight sm:text-6xl">
+            <h2 className="mt-6 font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-6xl">
               Devenez l&apos;un des premiers membres.
             </h2>
             <p className="mt-6 max-w-xl text-lg text-white/70">

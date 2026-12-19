@@ -212,7 +212,7 @@ export default function HelpPage() {
       </DocHero>
 
       {searching ? (
-        <section className="pb-24">
+        <section className="pb-16 sm:pb-24">
           <div className="max-w-4xl mx-auto px-6 sm:px-8">
             {filteredFaqs.length > 0 ? (
               <ul className="space-y-4">
@@ -241,13 +241,13 @@ export default function HelpPage() {
       ) : (
         <>
           {/* Quick links */}
-          <section className="pb-24">
+          <section className="pb-16 sm:pb-24">
             <div className="max-w-7xl mx-auto grid gap-6 px-6 sm:px-8 md:grid-cols-3 lg:px-12">
               {quickCards.map((card, i) => (
                 <Reveal key={card.label} delay={i * 0.08}>
                   <Link
                     href={card.href}
-                    className="group flex h-full flex-col rounded-[1.5rem] bg-white p-8 ring-1 ring-ink/10 transition-shadow hover:shadow-lg"
+                    className="group flex h-full flex-col rounded-[1.5rem] bg-white p-6 ring-1 ring-ink/10 transition-shadow sm:p-8 hover:shadow-lg"
                   >
                     <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint-bright/20 text-brand">
                       <card.icon className="h-6 w-6" />
@@ -270,7 +270,7 @@ export default function HelpPage() {
                 <SectionLabel index="01" tone="dark">
                   Sécurité
                 </SectionLabel>
-                <h2 className="mt-6 max-w-2xl font-display text-4xl font-bold leading-tight tracking-tight">
+                <h2 className="mt-6 max-w-2xl font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-4xl">
                   Des dispositifs pensés pour votre tranquillité.
                 </h2>
               </Reveal>
@@ -289,18 +289,18 @@ export default function HelpPage() {
           </section>
 
           {/* Community rules */}
-          <section className="bg-white py-24 lg:py-32">
+          <section className="bg-white py-16 sm:py-24 lg:py-32">
             <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
               <Reveal>
                 <SectionLabel index="02">Règles de la communauté</SectionLabel>
-                <h2 className="mt-6 max-w-2xl font-display text-4xl font-bold leading-tight tracking-tight">
+                <h2 className="mt-6 max-w-2xl font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-4xl">
                   Les engagements de chacun.
                 </h2>
               </Reveal>
               <div className="mt-12 grid gap-6 lg:grid-cols-2">
                 {categories.map((category, ci) => (
                   <Reveal key={category.id} delay={ci * 0.1}>
-                    <div className="h-full rounded-[2rem] bg-paper p-8 sm:p-10">
+                    <div className="h-full rounded-[2rem] bg-paper p-6 sm:p-10">
                       <div className="flex items-center gap-3">
                         <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand text-white">
                           <category.icon className="h-5 w-5" />
@@ -323,11 +323,11 @@ export default function HelpPage() {
           </section>
 
           {/* FAQ */}
-          <section id="faq" className="scroll-mt-16 py-24 lg:py-32">
+          <section id="faq" className="scroll-mt-16 py-16 sm:py-24 lg:py-32">
             <div className="max-w-7xl mx-auto grid gap-12 px-6 sm:px-8 lg:grid-cols-12 lg:px-12">
               <Reveal className="lg:col-span-4">
                 <SectionLabel index="03">FAQ</SectionLabel>
-                <h2 className="mt-6 font-display text-4xl font-bold leading-tight tracking-tight">Parcourir par catégorie</h2>
+                <h2 className="mt-6 font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-4xl">Parcourir par catégorie</h2>
                 <p className="mt-4 text-ink/60">Tout ce que vous devez savoir sur Wakalo.</p>
               </Reveal>
               <div className="space-y-10 lg:col-span-8">
@@ -352,8 +352,8 @@ export default function HelpPage() {
 
       {/* Support CTA */}
       <section className="px-4 pb-4 sm:px-6 sm:pb-6">
-        <div className="rounded-[2rem] bg-forest-deep px-6 py-20 text-center text-white sm:px-8">
-          <h2 className="font-display text-4xl font-bold">Vous ne trouvez pas de réponse ?</h2>
+        <div className="rounded-[2rem] bg-forest-deep px-6 py-14 text-center sm:py-20 text-white sm:px-8">
+          <h2 className="font-display text-[2rem] font-bold sm:text-4xl">Vous ne trouvez pas de réponse ?</h2>
           <p className="mt-4 text-lg text-white/70">Notre équipe est là pour vous aider.</p>
           <a
             href={`mailto:${SUPPORT_EMAIL}`}

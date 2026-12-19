@@ -59,10 +59,10 @@ const socialLinks = [
 export default function Footer() {
   return (
     <footer className="bg-forest-deep text-paper">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pt-20 pb-10">
-        <div className="grid gap-12 lg:grid-cols-5">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pt-14 pb-8 sm:pt-20 sm:pb-10">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-5 lg:gap-12">
           {/* Brand */}
-          <div className="lg:col-span-2">
+          <div className="col-span-2">
             <p className="font-display text-3xl font-bold tracking-tight">
               wakalo <span className="text-mint-bright font-medium">corp</span>
             </p>
@@ -114,7 +114,7 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-16 pt-8 border-t border-paper/10 flex flex-col-reverse md:flex-row justify-between items-center gap-6">
+        <div className="mt-10 sm:mt-16 pt-8 border-t border-paper/10 flex flex-col-reverse md:flex-row justify-between items-center gap-6">
           <p className="text-paper/50 text-sm">© {new Date().getFullYear()} Wakalo Corp. Tous droits réservés.</p>
           <div className="flex items-center gap-3">
             {socialLinks.map((social) => (

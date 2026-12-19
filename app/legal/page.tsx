@@ -223,11 +223,11 @@ export default function LegalPage() {
         subtitle="Informations légales concernant Wakalo Corp et l'application Wakalo."
       />
 
-      <section className="pb-24">
+      <section className="pb-16 sm:pb-24">
         <div className="max-w-4xl mx-auto space-y-6 px-6 sm:px-8">
           {sections.map((section) => (
             <Reveal key={section.num}>
-              <article className="rounded-[1.5rem] bg-white p-8 ring-1 ring-ink/10 sm:p-10">
+              <article className="rounded-[1.5rem] bg-white p-6 ring-1 ring-ink/10 sm:p-10">
                 <div className="flex items-center gap-4">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-mint-bright/20 text-brand">
                     <section.icon className="h-5 w-5" />
@@ -242,7 +242,7 @@ export default function LegalPage() {
           ))}
 
           <Reveal>
-            <article className="rounded-[1.5rem] bg-white p-8 ring-1 ring-ink/10 sm:p-10">
+            <article className="rounded-[1.5rem] bg-white p-6 ring-1 ring-ink/10 sm:p-10">
               <h2 className="font-display text-xl font-bold sm:text-2xl">5. DONNÉES PERSONNELLES</h2>
               <div className="mt-6 space-y-6">
                 {dataSections.map((sub, i) => (
@@ -263,7 +263,7 @@ export default function LegalPage() {
           </Reveal>
 
           <Reveal>
-            <article className="space-y-8 rounded-[1.5rem] bg-white p-8 ring-1 ring-ink/10 sm:p-10">
+            <article className="space-y-8 rounded-[1.5rem] bg-white p-6 ring-1 ring-ink/10 sm:p-10">
               {lastSections.map((section, index) => (
                 <div key={section.num} className={index > 0 ? "pt-8 border-t border-ink/10" : ""}>
                   <h2 className="mb-4 font-display text-xl font-bold sm:text-2xl">

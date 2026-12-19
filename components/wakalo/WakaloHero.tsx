@@ -6,10 +6,10 @@ import PhoneMockup from "@/components/corp/PhoneMockup";
 
 export default function WakaloHero() {
   return (
-    <section className="relative overflow-hidden bg-paper text-ink pt-32 pb-20 lg:pt-40 lg:pb-28">
+    <section className="relative overflow-hidden bg-paper text-ink pt-28 pb-16 sm:pt-32 sm:pb-20 lg:pt-40 lg:pb-28">
       <div aria-hidden className="pointer-events-none absolute -top-40 -right-40 h-[36rem] w-[36rem] rounded-full bg-mint-bright/20 blur-3xl" />
 
-      <div className="relative max-w-7xl mx-auto grid gap-16 px-6 sm:px-8 lg:grid-cols-12 lg:items-center lg:px-12">
+      <div className="relative max-w-7xl mx-auto grid gap-10 px-6 sm:gap-16 sm:px-8 lg:grid-cols-12 lg:items-center lg:px-12">
         <div className="lg:col-span-7">
           <HeroIn>
             <p className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white/70 px-4 py-1.5 text-sm font-medium text-ink/70">
@@ -18,7 +18,7 @@ export default function WakaloHero() {
             </p>
           </HeroIn>
           <HeroIn delay={0.1}>
-            <h1 className="mt-8 font-display text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
+            <h1 className="mt-8 font-display text-[2.75rem] font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
               Le covoiturage pensé pour le <span className="text-brand">Bénin</span>.
             </h1>
           </HeroIn>

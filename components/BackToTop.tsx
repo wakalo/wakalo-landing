@@ -56,7 +56,7 @@ export default function BackToTop() {
         }}
         whileHover={{ scale: 1.1, y: -2 }}
         whileTap={{ scale: 0.9 }}
-        className="fixed bottom-8 right-8 z-40 w-14 h-14 rounded-full bg-gradient-to-br from-forest-deep to-green-living text-white shadow-2xl shadow-mint-bright/30 flex items-center justify-center group hover:shadow-mint-bright/50 transition-shadow"
+        className="fixed bottom-5 right-5 z-40 w-12 h-12 sm:bottom-8 sm:right-8 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-forest-deep to-green-living text-white shadow-2xl shadow-mint-bright/30 flex items-center justify-center group hover:shadow-mint-bright/50 transition-shadow"
         aria-label="Retour en haut"
       >
         {/* Circular Progress Ring */}

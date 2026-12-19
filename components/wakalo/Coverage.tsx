@@ -11,11 +11,11 @@ const cities = [
 
 export default function Coverage() {
   return (
-    <section id="coverage" className="scroll-mt-16 bg-white text-ink py-24 lg:py-32">
-      <div className="max-w-7xl mx-auto grid gap-16 px-6 sm:px-8 lg:grid-cols-2 lg:items-center lg:px-12">
+    <section id="coverage" className="scroll-mt-16 bg-white text-ink py-16 sm:py-24 lg:py-32">
+      <div className="max-w-7xl mx-auto grid gap-10 px-6 sm:gap-16 sm:px-8 lg:grid-cols-2 lg:items-center lg:px-12">
         <Reveal>
           <SectionLabel index="04">Couverture</SectionLabel>
-          <h2 className="mt-6 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+          <h2 className="mt-6 font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-5xl">
             Du sud au nord, à travers tout le Bénin.
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-ink/70">

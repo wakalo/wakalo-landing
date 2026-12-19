@@ -31,12 +31,12 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="scroll-mt-16 bg-paper text-ink py-24 lg:py-32">
+    <section id="services" className="scroll-mt-16 bg-paper text-ink py-16 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="grid gap-8 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
             <SectionLabel index="02">Services</SectionLabel>
-            <h2 className="mt-6 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+            <h2 className="mt-6 font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-5xl">
               Ce que nous construisons pour vous.
             </h2>
           </Reveal>
@@ -48,12 +48,12 @@ export default function Services() {
           </Reveal>
         </div>
 
-        <ul className="mt-16 border-b border-ink/10">
+        <ul className="mt-10 sm:mt-16 border-b border-ink/10">
           {services.map((s, i) => (
             <li key={s.title}>
               <Reveal delay={i * 0.05}>
-                <div className="group grid gap-4 border-t border-ink/10 py-8 transition-colors sm:grid-cols-12 sm:items-center lg:py-10">
-                  <span className="font-display text-sm text-ink/40 sm:col-span-1">0{i + 1}</span>
+                <div className="group grid gap-4 border-t border-ink/10 py-6 transition-colors sm:grid-cols-12 sm:py-8 sm:items-center lg:py-10">
+                  <span className="hidden font-display text-sm text-ink/40 sm:col-span-1 sm:block">0{i + 1}</span>
                   <div className="flex items-center gap-4 sm:col-span-5">
                     <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-ink/15 transition-colors group-hover:border-brand group-hover:bg-brand group-hover:text-white">
                       <s.icon className="h-5 w-5" />

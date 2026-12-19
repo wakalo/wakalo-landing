@@ -38,11 +38,11 @@ const faqs = [
 
 export default function FAQ() {
   return (
-    <section id="faq" className="scroll-mt-16 bg-paper text-ink py-24 lg:py-32">
+    <section id="faq" className="scroll-mt-16 bg-paper text-ink py-16 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto grid gap-12 px-6 sm:px-8 lg:grid-cols-12 lg:px-12">
         <Reveal className="lg:col-span-4">
           <SectionLabel index="05">FAQ</SectionLabel>
-          <h2 className="mt-6 font-display text-4xl font-bold leading-tight tracking-tight">Questions fréquentes</h2>
+          <h2 className="mt-6 font-display text-[2rem] font-bold leading-tight tracking-tight sm:text-4xl">Questions fréquentes</h2>
           <p className="mt-4 text-ink/60">
             Vous ne trouvez pas votre réponse ?{" "}
             <Link href="/help" className="font-semibold text-brand underline-offset-4 hover:underline">

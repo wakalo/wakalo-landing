@@ -6,12 +6,11 @@ import HeroIn from "./HeroIn";
 const stats = [
   { value: "Web & mobile", label: "Applications sur mesure" },
   { value: "1 produit", label: "En bêta : Wakalo" },
-  { value: "4 experts", label: "Basés à Cotonou" },
 ];
 
 export default function CorpHero() {
   return (
-    <section className="relative bg-paper text-ink overflow-hidden pt-32 pb-16 lg:pt-40 lg:pb-24">
+    <section className="relative bg-paper text-ink overflow-hidden pt-28 pb-12 sm:pt-32 sm:pb-16 lg:pt-40 lg:pb-24">
       {/* Soft brand glow */}
       <div
         aria-hidden
@@ -29,7 +28,7 @@ export default function CorpHero() {
             </HeroIn>
 
             <HeroIn delay={0.1}>
-              <h1 className="mt-8 font-display text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl xl:text-8xl">
+              <h1 className="mt-8 font-display text-[2.75rem] font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl xl:text-8xl">
                 Nous concevons les solutions{" "}
                 <span className="text-brand">numériques</span> de demain.
               </h1>
@@ -63,7 +62,7 @@ export default function CorpHero() {
           </div>
 
           <HeroIn delay={0.2} className="lg:col-span-5">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-ink">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] bg-ink sm:aspect-[4/5]">
               <Image
                 src="/benin/cotonou-1.jpg"
                 alt="Vue de Cotonou"
@@ -85,11 +84,11 @@ export default function CorpHero() {
 
         {/* Stat strip */}
         <HeroIn delay={0.4}>
-          <dl className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-ink/10 bg-ink/10 sm:grid-cols-3">
+          <dl className="mt-10 sm:mt-16 grid gap-px overflow-hidden rounded-2xl border border-ink/10 bg-ink/10 grid-cols-2">
             {stats.map((s) => (
-              <div key={s.label} className="bg-paper px-6 py-6">
+              <div key={s.label} className="bg-paper px-4 py-5 sm:px-6 sm:py-6">
                 <dt className="text-sm text-ink/60">{s.label}</dt>
-                <dd className="mt-1 font-display text-2xl font-bold">{s.value}</dd>
+                <dd className="mt-1 font-display text-xl font-bold sm:text-2xl">{s.value}</dd>
               </div>
             ))}
           </dl>
