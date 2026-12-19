@@ -10,6 +10,7 @@ const navLinks = [
   { href: "/", label: "Accueil" },
   { href: "/#services", label: "Services" },
   { href: "/wakalo", label: "Wakalo" },
+  { href: "/apps", label: "Applications" },
   { href: "/about", label: "À propos" },
   { href: "/contact", label: "Contact" },
 ];
@@ -32,14 +33,15 @@ export default function Navbar() {
 
   const solid = scrolled || isMenuOpen;
 
+  const isActive = (href: string) =>
+    href === "/apps" ? /^(\/en)?\/apps(\/|$)/.test(pathname) : pathname === href;
+
   const linkClass = (href: string) =>
-    pathname === href ? "text-brand" : "text-ink/70 hover:text-ink";
+    isActive(href) ? "text-brand" : "text-ink/70 hover:text-ink";
 
   return (
-    <motion.nav
-      initial={{ y: -100 }}
-      animate={{ y: 0 }}
-      transition={{ duration: 0.5 }}
+    // Plain <nav> (no JS entrance animation) so the bar stays visible when JavaScript is off
+    <nav
       className={`fixed w-full z-50 transition-all duration-300 ${
         solid ? "bg-paper/90 backdrop-blur-md border-b border-ink/10" : "bg-transparent"
       }`}
@@ -53,7 +55,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex items-center gap-7">
+          <div className="hidden lg:flex items-center gap-7 whitespace-nowrap">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -76,7 +78,7 @@ export default function Navbar() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 text-ink"
+            className="lg:hidden p-2 text-ink"
             aria-label="Menu"
             aria-expanded={isMenuOpen}
           >
@@ -93,7 +95,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden overflow-hidden border-t border-ink/10 bg-paper"
+            className="lg:hidden overflow-hidden border-t border-ink/10 bg-paper"
           >
             <div className="px-6 py-6 space-y-2">
               {navLinks.map((link) => (
@@ -117,6 +119,6 @@ export default function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
-    </motion.nav>
+    </nav>
   );
 }

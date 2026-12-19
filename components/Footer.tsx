@@ -37,6 +37,8 @@ const footerColumns = [
     title: "Produits",
     links: [
       { name: "Wakalo · Covoiturage", href: "/wakalo" },
+      { name: "Applications mobiles", href: "/apps/" },
+      { name: "Crisis Drills · iPhone", href: "/apps/crisis/" },
       { name: "Rejoindre la bêta", href: BETA_FORM_URL, external: true },
     ],
   },
