@@ -12,7 +12,9 @@ function readDoc(file: string): string {
   const html = fs.readFileSync(path.join(process.cwd(), "content", "calertes", file), "utf8");
   const main = html.match(/<main>([\s\S]*)<\/main>/);
   if (!main) throw new Error(`content/calertes/${file}: no <main> element`);
-  return main[1];
+  // Wrap the plain-text email addresses in mailto links; the visible text stays the same.
+  // (The source texts contain no other links or attributes holding an address.)
+  return main[1].replace(/[\w.+-]+@wakalo\.online/g, (email) => `<a href="mailto:${email}">${email}</a>`);
 }
 
 export default function LegalDoc({ file }: { file: string }) {
