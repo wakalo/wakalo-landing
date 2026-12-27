@@ -58,7 +58,9 @@ const socialLinks = [
   { icon: TikTokIcon, href: "#", label: "TikTok" },
 ];
 
-export default function Footer() {
+// hideContact: drop the company email/phone/city block (used on the Calertes pages, whose
+// publisher is a private individual: no phone or address must appear there).
+export default function Footer({ hideContact = false }: { hideContact?: boolean }) {
   return (
     <footer className="bg-forest-deep text-paper">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pt-14 pb-8 sm:pt-20 sm:pb-10">
@@ -72,6 +74,7 @@ export default function Footer() {
               Entreprise du numérique basée à Cotonou. Nous concevons des applications sur mesure
               et développons nos propres produits.
             </p>
+            {!hideContact && (
             <div className="mt-8 space-y-3 text-sm">
               <a href={`mailto:${CONTACT_EMAIL}`} className="flex items-center gap-3 text-paper/70 hover:text-mint-bright transition-colors">
                 <Mail className="w-4 h-4" />
@@ -86,6 +89,7 @@ export default function Footer() {
                 Cotonou, Bénin
               </p>
             </div>
+            )}
           </div>
 
           {footerColumns.map((col) => (
