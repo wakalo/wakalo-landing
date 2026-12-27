@@ -3,7 +3,7 @@ import { ArrowUpRight, Check, LifeBuoy, ShieldCheck } from "lucide-react";
 import AppsShell from "./AppsShell";
 import AppStoreBadge from "./AppStoreBadge";
 import HeroIn from "@/components/corp/HeroIn";
-import { crisisCopy, crisisPaths, type Locale } from "@/lib/crisis";
+import { CRISIS_APP_STORE_URL, crisisCopy, crisisPaths, type Locale } from "@/lib/crisis";
 
 export default function CrisisHome({ locale }: { locale: Locale }) {
   const t = crisisCopy[locale];
@@ -42,7 +42,7 @@ export default function CrisisHome({ locale }: { locale: Locale }) {
             <p className="mt-8 max-w-2xl font-display text-2xl font-semibold leading-snug sm:text-3xl">{t.tagline}</p>
           </HeroIn>
           <HeroIn delay={0.2} className="mt-10">
-            <AppStoreBadge locale={locale} />
+            <AppStoreBadge locale={locale} url={CRISIS_APP_STORE_URL} />
           </HeroIn>
         </div>
       </section>
