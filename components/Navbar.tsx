@@ -10,7 +10,6 @@ const navLinks = [
   { href: "/", label: "Accueil" },
   { href: "/#services", label: "Services" },
   { href: "/wakalo", label: "Wakalo" },
-  { href: "/apps", label: "Applications" },
   { href: "/about", label: "À propos" },
   { href: "/contact", label: "Contact" },
 ];
@@ -33,8 +32,7 @@ export default function Navbar() {
 
   const solid = scrolled || isMenuOpen;
 
-  const isActive = (href: string) =>
-    href === "/apps" ? /^(\/en)?\/apps(\/|$)/.test(pathname) : pathname === href;
+  const isActive = (href: string) => pathname === href;
 
   const linkClass = (href: string) =>
     isActive(href) ? "text-brand" : "text-ink/70 hover:text-ink";
